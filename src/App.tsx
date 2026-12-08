@@ -5,7 +5,6 @@ import { BirthdayReveal } from './components/BirthdayReveal';
 import { FinalCelebration } from './components/FinalCelebration';
 import { Fireworks } from './components/Fireworks';
 import { FunnySection } from './components/FunnySection';
-import { GiftBox } from './components/GiftBox';
 import { IntroScreen } from './components/IntroScreen';
 import { MemorySection } from './components/MemorySection';
 import { MusicPlayer } from './components/MusicPlayer';
@@ -74,7 +73,6 @@ export function App() {
                 <FunnySection />
                 <PersonalLetter />
                 <BirthdayCake onCelebrate={triggerCelebrationBurst} />
-                <GiftBox onCelebrate={triggerCelebrationBurst} />
                 <FinalCelebration onReplay={handleReplay} />
               </main>
 

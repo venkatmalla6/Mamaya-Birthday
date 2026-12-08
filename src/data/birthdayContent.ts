@@ -109,14 +109,6 @@ export const CAKE_CONTENT = {
   resetCakeButton: 'Light the Candles Again',
 };
 
-export const GIFT_CONTENT = {
-  promptText: 'A Little Gift for Mamaya 🎁',
-  tapToOpen: 'Click to Open Your Gift Box',
-  revealedTitle: 'You Are the Greatest Gift to Our Family, Mamaya!',
-  revealedSubtitle:
-    'Your love, support, and laughter are the best present we could ever ask for. Stay with us just like this forever!',
-};
-
 export const FINALE_CONTENT = {
   mainHeading: 'Once Again, Happy Birthday Ganesh Mamaya!',
   subHeading: 'May your life forever be filled with laughter, warmth, and happiness.',

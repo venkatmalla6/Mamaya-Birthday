@@ -10,7 +10,6 @@ const NAV_ITEMS = [
   { id: 'funny', label: 'Funny Moments' },
   { id: 'letter', label: 'Letter' },
   { id: 'cake', label: 'Cake' },
-  { id: 'surprise', label: 'Surprise' },
 ];
 
 export function Navigation() {
