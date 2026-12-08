@@ -1,0 +1,83 @@
+@import "./styles/animations.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-obsidian: #070606;
+    --bg-charcoal: #110f0d;
+    --gold-champagne: #e6c770;
+    --gold-rich: #d4af37;
+    --gold-deep: #9c7a24;
+    --warm-white: #f8f3e9;
+    --warm-muted: #c8bca8;
+  }
+
+  html {
+    background-color: #070606;
+    color: #f8f3e9;
+    font-family: 'Inter', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #070606;
+    overflow-x: hidden;
+  }
+}
+
+.font-telugu {
+  font-family: 'Noto Sans Telugu', 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.font-sans-body {
+  font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f8e7b4 0%, #d4af37 45%, #f5d882 75%, #b58927 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-luxury {
+  background: linear-gradient(145deg, rgba(24, 20, 16, 0.84), rgba(11, 10, 9, 0.9));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(248, 231, 180, 0.08);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090807;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.6);
+}
